@@ -1,0 +1,367 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D0DB1C67A82F7D0DE764937 /* PairingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 961D57DE74C8D61F99876384 /* PairingSheet.swift */; };
+		3EE38884CD4FE63CE3C04A92 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9E85F4D262DBA6521FC65F9 /* ContentView.swift */; };
+		4C340B56D8988B652C1C2C23 /* ProtobufCoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4A4F477C250ACE43D3F2EE /* ProtobufCoder.swift */; };
+		4D3C32D1AE5BF1FF54C45A03 /* RemoteControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 872E29E6A940C00D8F1C5E82 /* RemoteControlView.swift */; };
+		56D894C1A2A70817DD27CFA5 /* RemoteKeyCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8345E10675DDBB7F8DBFBCC3 /* RemoteKeyCode.swift */; };
+		67E7B8BB4700391DAEAE4D21 /* TVDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7271180A2C9F56ACA59FBFE /* TVDevice.swift */; };
+		69847E290CCC40B743F3E1FC /* AndroidTVPairingClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05A16A8C5E4293FDF02FF7BE /* AndroidTVPairingClient.swift */; };
+		7D1DBA83F5517888388F38D2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4520D96AC0EDB42E750BB2B /* Assets.xcassets */; };
+		85EAF9D9B9434927744BA4D7 /* CertificateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC339BD646F15DB6BA7A659A /* CertificateManager.swift */; };
+		A8EDD9274125BAB9F1DEF4CB /* TVDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E5252B85C992EC37D903B8 /* TVDiscoveryService.swift */; };
+		B35C02FD889E8E5D143452B8 /* DiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0557DBC829A2EE81B1376F2E /* DiscoveryView.swift */; };
+		B819338D4A5D748BF17A7E21 /* AndroidTVRemoteClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F75195CCA2F2E81D2C51FDB8 /* AndroidTVRemoteClient.swift */; };
+		C0FF33AE870CF9E2E69FF2B1 /* RokuRemoteClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B717A2499ED4BA4B4556BB65 /* RokuRemoteClient.swift */; };
+		CDF84B5B6D54611EAE0A3DA2 /* WestinghouseRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D600D70F3ABAD0B5F19F0995 /* WestinghouseRemoteApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0557DBC829A2EE81B1376F2E /* DiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryView.swift; sourceTree = "<group>"; };
+		05A16A8C5E4293FDF02FF7BE /* AndroidTVPairingClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidTVPairingClient.swift; sourceTree = "<group>"; };
+		12F1C9823B7D241C34392D7F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3F799D5450EA558D5B8FA712 /* WestinghouseRemote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WestinghouseRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8345E10675DDBB7F8DBFBCC3 /* RemoteKeyCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteKeyCode.swift; sourceTree = "<group>"; };
+		872E29E6A940C00D8F1C5E82 /* RemoteControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteControlView.swift; sourceTree = "<group>"; };
+		961D57DE74C8D61F99876384 /* PairingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingSheet.swift; sourceTree = "<group>"; };
+		B717A2499ED4BA4B4556BB65 /* RokuRemoteClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuRemoteClient.swift; sourceTree = "<group>"; };
+		B9E85F4D262DBA6521FC65F9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C7271180A2C9F56ACA59FBFE /* TVDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVDevice.swift; sourceTree = "<group>"; };
+		D600D70F3ABAD0B5F19F0995 /* WestinghouseRemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WestinghouseRemoteApp.swift; sourceTree = "<group>"; };
+		D8E5252B85C992EC37D903B8 /* TVDiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVDiscoveryService.swift; sourceTree = "<group>"; };
+		DC339BD646F15DB6BA7A659A /* CertificateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificateManager.swift; sourceTree = "<group>"; };
+		F4520D96AC0EDB42E750BB2B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F75195CCA2F2E81D2C51FDB8 /* AndroidTVRemoteClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidTVRemoteClient.swift; sourceTree = "<group>"; };
+		FE4A4F477C250ACE43D3F2EE /* ProtobufCoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtobufCoder.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		804DB52E2955449D2F091C7E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3F799D5450EA558D5B8FA712 /* WestinghouseRemote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B9E85F4D262DBA6521FC65F9 /* ContentView.swift */,
+				0557DBC829A2EE81B1376F2E /* DiscoveryView.swift */,
+				961D57DE74C8D61F99876384 /* PairingSheet.swift */,
+				872E29E6A940C00D8F1C5E82 /* RemoteControlView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8777FF69244FA5CB4CC30D2B /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				FE4A4F477C250ACE43D3F2EE /* ProtobufCoder.swift */,
+				DC339BD646F15DB6BA7A659A /* CertificateManager.swift */,
+				D8E5252B85C992EC37D903B8 /* TVDiscoveryService.swift */,
+				05A16A8C5E4293FDF02FF7BE /* AndroidTVPairingClient.swift */,
+				F75195CCA2F2E81D2C51FDB8 /* AndroidTVRemoteClient.swift */,
+				B717A2499ED4BA4B4556BB65 /* RokuRemoteClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C7271180A2C9F56ACA59FBFE /* TVDevice.swift */,
+				8345E10675DDBB7F8DBFBCC3 /* RemoteKeyCode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B9340614599AB78F485950C7 = {
+			isa = PBXGroup;
+			children = (
+				C44A173F8DEC1E3D1BDDE316 /* WestinghouseRemote */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C44A173F8DEC1E3D1BDDE316 /* WestinghouseRemote */ = {
+			isa = PBXGroup;
+			children = (
+				D1D0524B025E57AFFF263442 /* App */,
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				8777FF69244FA5CB4CC30D2B /* Networking */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				F4520D96AC0EDB42E750BB2B /* Assets.xcassets */,
+				12F1C9823B7D241C34392D7F /* Info.plist */,
+			);
+			path = WestinghouseRemote;
+			sourceTree = "<group>";
+		};
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D600D70F3ABAD0B5F19F0995 /* WestinghouseRemoteApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		789EDFBACCC65DDB8353AB1A /* WestinghouseRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2F62AAE534BA46EC59716F3 /* Build configuration list for PBXNativeTarget "WestinghouseRemote" */;
+			buildPhases = (
+				D8E2B34C6803A5DAEDA2CB7E /* Sources */,
+				804DB52E2955449D2F091C7E /* Frameworks */,
+				00513FA0CE487262D0410603 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WestinghouseRemote;
+			productName = WestinghouseRemote;
+			productReference = 3F799D5450EA558D5B8FA712 /* WestinghouseRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B0454723BA29E3E6599E260D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "WestinghouseRemote" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B9340614599AB78F485950C7;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				789EDFBACCC65DDB8353AB1A /* WestinghouseRemote */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00513FA0CE487262D0410603 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D1DBA83F5517888388F38D2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D8E2B34C6803A5DAEDA2CB7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDF84B5B6D54611EAE0A3DA2 /* WestinghouseRemoteApp.swift in Sources */,
+				67E7B8BB4700391DAEAE4D21 /* TVDevice.swift in Sources */,
+				56D894C1A2A70817DD27CFA5 /* RemoteKeyCode.swift in Sources */,
+				4C340B56D8988B652C1C2C23 /* ProtobufCoder.swift in Sources */,
+				85EAF9D9B9434927744BA4D7 /* CertificateManager.swift in Sources */,
+				A8EDD9274125BAB9F1DEF4CB /* TVDiscoveryService.swift in Sources */,
+				69847E290CCC40B743F3E1FC /* AndroidTVPairingClient.swift in Sources */,
+				B819338D4A5D748BF17A7E21 /* AndroidTVRemoteClient.swift in Sources */,
+				C0FF33AE870CF9E2E69FF2B1 /* RokuRemoteClient.swift in Sources */,
+				3EE38884CD4FE63CE3C04A92 /* ContentView.swift in Sources */,
+				B35C02FD889E8E5D143452B8 /* DiscoveryView.swift in Sources */,
+				1D0DB1C67A82F7D0DE764937 /* PairingSheet.swift in Sources */,
+				4D3C32D1AE5BF1FF54C45A03 /* RemoteControlView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		06125DCB1954C4F7EEE69894 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AACF5BDB2BC481EB947517D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AB3F0C1C96C3F4D3D4AB9249 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NV2N68696C;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WestinghouseRemote/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.abdullahasad.westinghouse-remote-tv";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E07B8131BAB0D598AD460C2C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NV2N68696C;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WestinghouseRemote/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.abdullahasad.westinghouse-remote-tv";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "WestinghouseRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06125DCB1954C4F7EEE69894 /* Debug */,
+				AACF5BDB2BC481EB947517D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2F62AAE534BA46EC59716F3 /* Build configuration list for PBXNativeTarget "WestinghouseRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E07B8131BAB0D598AD460C2C /* Debug */,
+				AB3F0C1C96C3F4D3D4AB9249 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B0454723BA29E3E6599E260D /* Project object */;
+}
